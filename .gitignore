@@ -1,0 +1,28 @@
+# 个人记忆和对话历史
+.claude/memory/
+.claude/history.jsonl
+
+# IDE 和编辑器配置
+.vscode/
+.idea/
+
+# 依赖和构建产物
+node_modules/
+dist/
+build/
+
+# 环境变量文件（包含敏感信息）
+.env
+.env.local
+.env.*.local
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.log
+*.tmp
+*.swp
+*.swo
+*~
